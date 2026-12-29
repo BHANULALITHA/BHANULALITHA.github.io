@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bhanu Lalitha Duvvuri, AI engineer</title>
+<meta name="description" content="Senior AI engineer in Bengaluru working on GenAI, agents, computer vision and robotics.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Sans+Condensed:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f5f7f9;--ink:#122033;--soft:#4c5b70;--line:#c9d2dd;--blue:#1d4ed8;--band:#122033;--bandink:#f5f7f9}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101a29;--ink:#e8edf3;--soft:#a5b3c6;--line:#2b3a51;--blue:#8fb1ff;--band:#1b2940;--bandink:#e8edf3}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+.wrap{max-width:60rem;margin:auto;padding:0 1.25rem}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+header{background:var(--band);color:var(--bandink);padding:4rem 0 3rem}
+header a{color:var(--bandink);margin-right:1.5rem}
+h1,h2{font-family:"IBM Plex Sans Condensed",system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(2.6rem,9vw,5.5rem)}
+header p{max-width:36rem;font-size:1.2rem}
+section{display:grid;grid-template-columns:13rem 1fr;gap:1.5rem;padding:3rem 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.8rem}
+h3{font-size:1.1rem;margin:0}
+article{margin-bottom:1.75rem}
+article p,.rows p{margin:.25rem 0;color:var(--soft)}
+footer{padding:2rem 0 3rem}
+@media(max-width:40rem){section{grid-template-columns:1fr}}
+
+html{scroll-behavior:smooth}
+header{position:relative;overflow:hidden;min-height:88vh;display:flex;align-items:center;background:radial-gradient(circle at 80% 20%,#1e40af,#0b1630 65%);color:#f5f7f9}
+header a{color:#f5f7f9}
+header .wrap{position:relative;width:100%}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+#bar{position:fixed;top:0;left:0;height:4px;width:100%;background:linear-gradient(90deg,#22d3ee,#818cf8);transform:scaleX(0);transform-origin:left;z-index:9}
+h1{animation:rise 1s ease both}header p{animation:rise 1s .2s ease both}
+@keyframes rise{from{opacity:0;translate:0 30px}}
+.stats{display:flex;flex-wrap:wrap;gap:2rem 4rem;padding:2.5rem 0;border-bottom:1px solid var(--line)}
+.stats b{display:block;font:700 3.5rem/1 "IBM Plex Sans Condensed",sans-serif;color:var(--blue)}
+.flow{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.75rem 0}
+.flow span{border:2px solid var(--blue);border-radius:2rem;padding:.2rem .8rem;font-size:.9rem;animation:glow 4s infinite}
+.flow span:nth-child(2){animation-delay:1s}.flow span:nth-child(3){animation-delay:2s}.flow span:nth-child(4){animation-delay:3s}
+@keyframes glow{0%,25%{background:var(--blue);color:var(--bg)}35%,100%{background:transparent}}
+.js .rv{opacity:0;translate:0 36px;transition:opacity .7s,translate .7s}
+.js .rv.in{opacity:1;translate:0}
+section article{border-left:3px solid var(--line);padding-left:1rem;transition:border-color .3s,translate .7s,opacity .7s}
+section article:hover{border-color:var(--blue)}
+
+h1{background:linear-gradient(100deg,#fff 30%,#67e8f9,#a5b4fc,#fff 70%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1s ease both,shine 7s linear infinite}
+@keyframes shine{to{background-position:-300% 0}}
+#role{font-weight:600;color:#67e8f9;min-height:2rem;margin:.5rem 0}
+#role::after{content:"|";animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.tape{overflow:hidden;white-space:nowrap;background:linear-gradient(90deg,#1d4ed8,#6d28d9);color:#fff;padding:.8rem 0;font-weight:600}
+.tape div{display:inline-block;animation:slide 30s linear infinite}
+.tape:hover div{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+section article{border-radius:0 .6rem .6rem 0;padding:.6rem 1rem;transition:border-color .3s,transform .2s,translate .7s,opacity .7s;background:radial-gradient(240px at var(--mx,-300px) var(--my,-300px),rgb(99 102 241/.18),transparent)}
+h2::after{content:"";display:block;height:4px;width:0;margin-top:.4rem;background:linear-gradient(90deg,#22d3ee,#818cf8);transition:width 1s .3s}
+h2.in::after{width:4rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.js .rv{opacity:1;translate:0}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header><canvas id="net" aria-hidden="true"></canvas><div class="wrap">
+<h1>Bhanu Lalitha Duvvuri</h1>
+<div id="role">Agentic AI systems</div>
+<p>Senior AI engineer in Bengaluru. I build GenAI and agent systems, and the evaluations that show whether they work. 7+ years in software, including 4+ in AI for automotive, enterprise and edge systems.</p>
+<a href="https://github.com/BHANULALITHA">GitHub</a>
+<a href="https://linkedin.com/in/bhanu-lalitha-duvvuri-889373154">LinkedIn</a>
+</div></header>
+<div class="tape" aria-hidden="true"><div><span>LangGraph ✦ RAG ✦ MCP ✦ AWS Bedrock ✦ Azure OpenAI ✦ vLLM ✦ PyTorch ✦ TensorRT ✦ Jetson Orin ✦ ROS2 ✦ LangGraph ✦ RAG ✦ MCP ✦ AWS Bedrock ✦ Azure OpenAI ✦ vLLM ✦ PyTorch ✦ TensorRT ✦ Jetson Orin ✦ ROS2 ✦ </span><span>LangGraph ✦ RAG ✦ MCP ✦ AWS Bedrock ✦ Azure OpenAI ✦ vLLM ✦ PyTorch ✦ TensorRT ✦ Jetson Orin ✦ ROS2 ✦ LangGraph ✦ RAG ✦ MCP ✦ AWS Bedrock ✦ Azure OpenAI ✦ vLLM ✦ PyTorch ✦ TensorRT ✦ Jetson Orin ✦ ROS2 ✦ </span></div></div>
+<main class="wrap">
+<div class="stats">
+<div><b data-n="7" data-s="+">7+</b>years of experience</div>
+<div><b data-n="50" data-s="%">50%</b>less test-case rework</div>
+<div><b data-n="40" data-s="%">40%</b>less manual RAG evaluation</div>
+</div>
+<section>
+<h2>Selected work</h2>
+<div>
+<article><h3>Multi-agent test-case generation</h3><div class="flow"><span>Plan</span>→<span>Generate</span>→<span>Evaluate</span>→<span>Regenerate</span></div><p>Planner, generator, evaluator and regeneration agents on AWS Bedrock. Evaluator feedback cut manual rework by about 50%.</p></article>
+<article><h3>RAG for an automotive manufacturer</h3><p>Hybrid retrieval, reranking and RAGAS evaluation. Cut manual evaluation effort by about 40%.</p></article>
+<article><h3>Issue triage and root-cause agents</h3><p>Vector and natural-language-to-SQL retrieval over vLLM-served models. Cut duplicate-issue detection time by about 40%.</p></article>
+<article><h3>Real-time computer vision</h3><p>Pedestrian pose prediction, driver monitoring and privacy masking with PyTorch, TensorRT and ONNX.</p></article>
+<article><h3>Robotics</h3><p>SLAM, sensor fusion and PnP navigation for mobile robots, with ROS2 packages on NVIDIA Jetson Orin.</p></article>
+<article><h3>EvalGuard (in progress)</h3><p>A platform for LLM evaluation and regression testing.</p></article>
+</div>
+</section>
+<section>
+<h2>On GitHub</h2>
+<div>
+<p>Code and experiments are on <a href="https://github.com/BHANULALITHA">github.com/BHANULALITHA</a>. The source for this site is <a href="https://github.com/BHANULALITHA/BHANULALITHA.github.io">here</a>.</p>
+<img src="https://ghchart.rshah.org/1d4ed8/BHANULALITHA" alt="GitHub contribution calendar" style="width:100%;background:#fff;padding:.5rem;border-radius:.4rem" onerror="this.remove()">
+<div id="repos" class="rows"></div>
+</div>
+</section>
+<section>
+<h2>Experience</h2>
+<div>
+<article><h3>Senior AI Engineer, automotive calibration intelligence</h3><p>Tata Consultancy Services, July 2026 to now. Azure OpenAI, RAG, LangGraph, MCP and A2A for signal analysis, plus surrogate models, Bayesian optimisation and NSGA-II for calibration.</p></article>
+<article><h3>Senior AI Engineer, ADAS AI and GenAI Center of Excellence</h3><p>Tata Consultancy Services, 2022 to 2026. LLM fine-tuning, multi-agent workflows, RAG and computer vision. Built an evaluation framework that contributed to about 20% improvement in latency, accuracy and cost efficiency.</p></article>
+<article><h3>Module Lead</h3><p>Tata Consultancy Services, 2019 to 2022. Java, Spring and MySQL applications and ETL workflows; led a team of three.</p></article>
+</div>
+</section>
+<section>
+<h2>Skills</h2>
+<div class="rows">
+<p><b>Programming:</b> Python, Java, SQL, FastAPI, Docker, CI/CD</p>
+<p><b>Agents:</b> LangChain, LangGraph, LlamaIndex, AutoGen, MCP, A2A</p>
+<p><b>Retrieval:</b> hybrid search, reranking, FAISS, Pinecone, ChromaDB, Qdrant, pgvector, Azure AI Search</p>
+<p><b>Training and evaluation:</b> LoRA, reward modelling, DPO, GRPO, multi-GPU training, RAGAS</p>
+<p><b>Vision and edge:</b> PyTorch, CUDA, OpenCV, TensorRT, ONNX, Jetson Orin, DRIVE AGX, DeepStream, ROS2</p>
+<p><b>Cloud:</b> AWS Bedrock, ECS, Lambda, Aurora, CloudWatch, Azure AI Foundry, vLLM</p>
+<p><b>Frontend:</b> React, TypeScript, Next.js, Material UI, Recharts</p>
+</div>
+</section>
+<section>
+<h2>Education</h2>
+<div class="rows">
+<p>M.Tech, Automotive Electronics, Amrita Vishwa Vidyapeetham, 2022 to 2024</p>
+<p>B.Tech, Electronics and Communication Engineering, Gayatri Vidya Parishad (JNTUK), 2015 to 2019</p>
+</div>
+</section>
+<section>
+<h2>Publications</h2>
+<div class="rows">
+<p>SSD Framework in Raspberry Pi for Object Detection of Autonomous Vehicles. IEEE CONECCT, 2024.</p>
+<p>Polar-PETR: Ego-Centric Query Parameterization for Multi-View 3D Object Detection with 360° Collision Warning System. IEEE ICACRS, 2026.</p>
+<p>Improving Vehicle Safety: 3D Lane and Blind Spot Detection for Enhanced Lane Change Assistance. Journal of Intelligent Decision Making and Information Science, vol. 3, 2026 (accepted).</p>
+</div>
+</section>
+<section>
+<h2>Certifications</h2>
+<div class="rows">
+<p>Claude Certified Architect, Professional (2026)</p>
+<p>Claude Certified Developer, Foundations (2026)</p>
+<p>Microsoft Azure AI Engineer Associate, AI-102 (2026)</p>
+<p>Deep Learning Specialization, Andrew Ng (2025)</p>
+<p>Hands-on Approach to AI for Real-World Applications, IIT Kharagpur, Certificate of Merit (2024)</p>
+</div>
+</section>
+<section>
+<h2>Leadership</h2>
+<div class="rows">
+<p>Conducted 120+ technical interviews across ADAS, ML and GenAI.</p>
+<p>Subject-matter expert for ADAS and AI solution architecture.</p>
+<p>Led robotics and edge AI proofs of concept and presented AI solutions to global clients.</p>
+</div>
+</section>
+</main>
+<footer class="wrap">To get in touch, <a href="https://linkedin.com/in/bhanu-lalitha-duvvuri-889373154">message me on LinkedIn</a>.</footer>
+<script>
+// Lists your most recently updated public repos.
+fetch("https://api.github.com/users/BHANULALITHA/repos?sort=updated&per_page=30")
+.then(r=>r.ok?r.json():[])
+.then(list=>{
+  const own=list.filter(r=>!r.fork&&!r.name.endsWith(".github.io")).slice(0,6);
+  for(const r of own){
+    const a=document.createElement("article"),h=document.createElement("h3"),l=document.createElement("a"),p=document.createElement("p");
+    l.href=r.html_url;l.textContent=r.name;p.textContent=r.description||(r.language?r.language+" project":"Public repository");
+    h.append(l);a.append(h,p);document.getElementById("repos").append(a);
+  }
+}).catch(()=>{});
+</script>
+<script>
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+addEventListener("scroll",()=>{const m=document.documentElement.scrollHeight-innerHeight;document.getElementById("bar").style.transform=`scaleX(${m?scrollY/m:0})`},{passive:true});
+if("IntersectionObserver" in window){
+  document.documentElement.classList.add("js");
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("in");io.unobserve(e.target);
+    const b=e.target.querySelector("[data-n]");if(!b||still)return;const t0=performance.now();
+    (function step(t){const k=Math.max(0,Math.min((t-t0)/1200,1));b.textContent=Math.round(k*b.dataset.n)+b.dataset.s;if(k<1)requestAnimationFrame(step)})(t0);
+  }),{threshold:.15});
+  document.querySelectorAll("article,h2,.stats>div,.rows p").forEach(el=>{el.classList.add("rv");io.observe(el)});
+}
+const c=document.getElementById("net"),x=c.getContext("2d");let w,h,pts;
+function size(){w=c.width=c.offsetWidth;h=c.height=c.offsetHeight;pts=Array.from({length:Math.min(70,w/16|0)},()=>({x:Math.random()*w,y:Math.random()*h,u:Math.random()-.5,v:Math.random()-.5}))}
+function draw(){x.clearRect(0,0,w,h);x.fillStyle="#7dd3fc";
+  pts.forEach((p,i)=>{p.x+=p.u*.6;p.y+=p.v*.6;if(p.x<0||p.x>w)p.u*=-1;if(p.y<0||p.y>h)p.v*=-1;
+    x.beginPath();x.arc(p.x,p.y,2,0,7);x.fill();
+    for(const q of pts.slice(i+1)){const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<130){x.strokeStyle=`rgba(125,211,252,${1-d/130})`;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}});
+  if(!still)requestAnimationFrame(draw)}
+addEventListener("resize",()=>{size();if(still)draw()});size();draw();
+</script>
+<script>
+(()=>{
+if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+const roles=["Agentic AI systems","RAG and evaluation","LLM fine-tuning","Computer vision at the edge","Robotics"],el=document.getElementById("role");
+let r=0,n=roles[0].length,dir=-1;
+(function type(){n+=dir;el.textContent=roles[r].slice(0,n);let wait=dir>0?70:35;
+  if(n===roles[r].length){dir=-1;wait=1600}else if(n===0){dir=1;r=(r+1)%roles.length}
+  setTimeout(type,wait)})();
+document.querySelectorAll("section article").forEach(a=>{
+  a.addEventListener("pointermove",e=>{const b=a.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;
+    a.style.setProperty("--mx",x+"px");a.style.setProperty("--my",y+"px");
+    a.style.transform=`perspective(700px) rotateX(${(.5-y/b.height)*4}deg) rotateY(${(x/b.width-.5)*4}deg)`});
+  a.addEventListener("pointerleave",()=>{a.style.transform="";a.style.setProperty("--mx","-300px")});
+});
+const head=document.querySelector("header");
+head.addEventListener("pointermove",e=>{const b=head.getBoundingClientRect(),mx=e.clientX-b.left,my=e.clientY-b.top;
+  pts.forEach(p=>{const dx=p.x-mx,dy=p.y-my,d=Math.hypot(dx,dy);if(d<120&&d){p.x+=dx/d*4;p.y+=dy/d*4}})});
+})();
+</script>
+</body>
+</html>
